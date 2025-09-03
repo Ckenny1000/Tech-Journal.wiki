@@ -29,27 +29,27 @@
 <h2>📚 Current Courses</h2>
 <h3>🌐 NET-150 - Network Fundamentals</h3>
 <ul>
-<li><strong>Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>Command Reference</strong> - Quick command lookup</li>
-<li><strong>Course Projects</strong> - Major assignments and assessments</li>
+<li><strong><a href="https://claude.ai/chat/NET-150-Weekly-Class-Notes">NET-150 Weekly Class Notes</a></strong> - Lecture notes and key concepts</li>
+<li><strong><a href="https://claude.ai/chat/NET-150-Lab-Assignments">NET-150 Lab Assignments</a></strong> - Hands-on exercises and troubleshooting</li>
+<li><strong><a href="https://claude.ai/chat/NET-150-Chapter-Reading-Notes">NET-150 Chapter Reading Notes</a></strong> - Textbook summaries and analysis</li>
+<li><strong><a href="https://claude.ai/chat/NET-150-Command-Reference">NET-150 Command Reference</a></strong> - Quick command lookup</li>
+<li><strong><a href="https://claude.ai/chat/NET-150-Course-Projects">NET-150 Course Projects</a></strong> - Major assignments and assessments</li>
 </ul>
 <h3>🔐 SEC-250-01 - Security Fundamentals</h3>
 <ul>
-<li><strong>Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>Command Reference</strong> - Quick command lookup</li>
-<li><strong>Course Projects</strong> - Major assignments and assessments</li>
+<li><strong><a href="https://claude.ai/chat/SEC-250-Weekly-Class-Notes">SEC-250 Weekly Class Notes</a></strong> - Lecture notes and key concepts</li>
+<li><strong><a href="https://claude.ai/chat/SEC-250-Lab-Assignments">SEC-250 Lab Assignments</a></strong> - Hands-on exercises and troubleshooting</li>
+<li><strong><a href="https://claude.ai/chat/SEC-250-Chapter-Reading-Notes">SEC-250 Chapter Reading Notes</a></strong> - Textbook summaries and analysis</li>
+<li><strong><a href="https://claude.ai/chat/SEC-250-Command-Reference">SEC-250 Command Reference</a></strong> - Quick command lookup</li>
+<li><strong><a href="https://claude.ai/chat/SEC-250-Course-Projects">SEC-250 Course Projects</a></strong> - Major assignments and assessments</li>
 </ul>
 <h3>💻 SYS-140-01 - System Administration</h3>
 <ul>
-<li><strong>Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>Command Reference</strong> - Quick command lookup</li>
-<li><strong>Course Projects</strong> - Major assignments and assessments</li>
+<li><strong><a href="https://claude.ai/chat/SYS-140-Weekly-Class-Notes">SYS-140 Weekly Class Notes</a></strong> - Lecture notes and key concepts</li>
+<li><strong><a href="https://claude.ai/chat/SYS-140-Lab-Assignments">SYS-140 Lab Assignments</a></strong> - Hands-on exercises and troubleshooting</li>
+<li><strong><a href="https://claude.ai/chat/SYS-140-Chapter-Reading-Notes">SYS-140 Chapter Reading Notes</a></strong> - Textbook summaries and analysis</li>
+<li><strong><a href="https://claude.ai/chat/SYS-140-Command-Reference">SYS-140 Command Reference</a></strong> - Quick command lookup</li>
+<li><strong><a href="https://claude.ai/chat/SYS-140-Course-Projects">SYS-140 Course Projects</a></strong> - Major assignments and assessments</li>
 </ul>
 <hr>
 <h2>🛠️ Templates &amp; Tools</h2>
@@ -185,25 +185,25 @@ Welcome to my technical learning journal. This wiki documents my coursework, lab
 ## 📚 Current Courses
 
 ### 🌐 NET-150 - Network Fundamentals
-- **Weekly Class Notes** - Lecture notes and key concepts
-- **Lab Assignments** - Hands-on exercises and troubleshooting
-- **Chapter Reading Notes** - Textbook summaries and analysis
-- **Command Reference** - Quick command lookup
-- **Course Projects** - Major assignments and assessments
+- **[[NET-150 Weekly Class Notes](https://claude.ai/chat/NET-150-Weekly-Class-Notes)](NET-150-Weekly-Class-Notes)** - Lecture notes and key concepts
+- **[[NET-150 Lab Assignments](https://claude.ai/chat/NET-150-Lab-Assignments)](NET-150-Lab-Assignments)** - Hands-on exercises and troubleshooting
+- **[[NET-150 Chapter Reading Notes](https://claude.ai/chat/NET-150-Chapter-Reading-Notes)](NET-150-Chapter-Reading-Notes)** - Textbook summaries and analysis
+- **[[NET-150 Command Reference](https://claude.ai/chat/NET-150-Command-Reference)](NET-150-Command-Reference)** - Quick command lookup
+- **[[NET-150 Course Projects](https://claude.ai/chat/NET-150-Course-Projects)](NET-150-Course-Projects)** - Major assignments and assessments
 
 ### 🔐 SEC-250-01 - Security Fundamentals
-- **Weekly Class Notes** - Lecture notes and key concepts
-- **Lab Assignments** - Hands-on exercises and troubleshooting
-- **Chapter Reading Notes** - Textbook summaries and analysis
-- **Command Reference** - Quick command lookup
-- **Course Projects** - Major assignments and assessments
+- **[[SEC-250 Weekly Class Notes](https://claude.ai/chat/SEC-250-Weekly-Class-Notes)](SEC-250-Weekly-Class-Notes)** - Lecture notes and key concepts
+- **[[SEC-250 Lab Assignments](https://claude.ai/chat/SEC-250-Lab-Assignments)](SEC-250-Lab-Assignments)** - Hands-on exercises and troubleshooting
+- **[[SEC-250 Chapter Reading Notes](https://claude.ai/chat/SEC-250-Chapter-Reading-Notes)](SEC-250-Chapter-Reading-Notes)** - Textbook summaries and analysis
+- **[[SEC-250 Command Reference](https://claude.ai/chat/SEC-250-Command-Reference)](SEC-250-Command-Reference)** - Quick command lookup
+- **[[SEC-250 Course Projects](https://claude.ai/chat/SEC-250-Course-Projects)](SEC-250-Course-Projects)** - Major assignments and assessments
 
 ### 💻 SYS-140-01 - System Administration
-- **Weekly Class Notes** - Lecture notes and key concepts
-- **Lab Assignments** - Hands-on exercises and troubleshooting
-- **Chapter Reading Notes** - Textbook summaries and analysis
-- **Command Reference** - Quick command lookup
-- **Course Projects** - Major assignments and assessments
+- **[[SYS-140 Weekly Class Notes](https://claude.ai/chat/SYS-140-Weekly-Class-Notes)](SYS-140-Weekly-Class-Notes)** - Lecture notes and key concepts
+- **[[SYS-140 Lab Assignments](https://claude.ai/chat/SYS-140-Lab-Assignments)](SYS-140-Lab-Assignments)** - Hands-on exercises and troubleshooting
+- **[[SYS-140 Chapter Reading Notes](https://claude.ai/chat/SYS-140-Chapter-Reading-Notes)](SYS-140-Chapter-Reading-Notes)** - Textbook summaries and analysis
+- **[[SYS-140 Command Reference](https://claude.ai/chat/SYS-140-Command-Reference)](SYS-140-Command-Reference)** - Quick command lookup
+- **[[SYS-140 Course Projects](https://claude.ai/chat/SYS-140-Course-Projects)](SYS-140-Course-Projects)** - Major assignments and assessments
 
 ---
 
