@@ -13,41 +13,41 @@
 <h2>📚 Current Courses</h2>
 <h3>🌐 NET-150 - Network Fundamentals</h3>
 <ul>
-<li><strong>NET-150 Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>NET-150 Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>NET-150 Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>NET-150 Command Reference</strong> - Quick command lookup</li>
-<li><strong>NET-150 Course Projects</strong> - Major assignments and assessments</li>
+<li><a href="https://claude.ai/chat/NET-150-Weekly-Class-Notes">NET-150 Weekly Class Notes</a> - Lecture notes and key concepts</li>
+<li><a href="https://claude.ai/chat/NET-150-Lab-Assignments">NET-150 Lab Assignments</a> - Hands-on exercises and troubleshooting</li>
+<li><a href="https://claude.ai/chat/NET-150-Chapter-Reading-Notes">NET-150 Chapter Reading Notes</a> - Textbook summaries and analysis</li>
+<li><a href="https://claude.ai/chat/NET-150-Command-Reference">NET-150 Command Reference</a> - Quick command lookup</li>
+<li><a href="https://claude.ai/chat/NET-150-Course-Projects">NET-150 Course Projects</a> - Major assignments and assessments</li>
 </ul>
 <h3>🔐 SEC-250-01 - Security Fundamentals</h3>
 <ul>
-<li><strong>SEC-250 Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>SEC-250 Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>SEC-250 Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>SEC-250 Command Reference</strong> - Quick command lookup</li>
-<li><strong>SEC-250 Course Projects</strong> - Major assignments and assessments</li>
+<li><a href="https://claude.ai/chat/SEC-250-Weekly-Class-Notes">SEC-250 Weekly Class Notes</a> - Lecture notes and key concepts</li>
+<li><a href="https://claude.ai/chat/SEC-250-Lab-Assignments">SEC-250 Lab Assignments</a> - Hands-on exercises and troubleshooting</li>
+<li><a href="https://claude.ai/chat/SEC-250-Chapter-Reading-Notes">SEC-250 Chapter Reading Notes</a> - Textbook summaries and analysis</li>
+<li><a href="https://claude.ai/chat/SEC-250-Command-Reference">SEC-250 Command Reference</a> - Quick command lookup</li>
+<li><a href="https://claude.ai/chat/SEC-250-Course-Projects">SEC-250 Course Projects</a> - Major assignments and assessments</li>
 </ul>
 <h3>💻 SYS-140-01 - System Administration</h3>
 <ul>
-<li><strong>SYS-140 Weekly Class Notes</strong> - Lecture notes and key concepts</li>
-<li><strong>SYS-140 Lab Assignments</strong> - Hands-on exercises and troubleshooting</li>
-<li><strong>SYS-140 Chapter Reading Notes</strong> - Textbook summaries and analysis</li>
-<li><strong>SYS-140 Command Reference</strong> - Quick command lookup</li>
-<li><strong>SYS-140 Course Projects</strong> - Major assignments and assessments</li>
+<li><a href="https://claude.ai/chat/SYS-140-Weekly-Class-Notes">SYS-140 Weekly Class Notes</a> - Lecture notes and key concepts</li>
+<li><a href="https://claude.ai/chat/SYS-140-Lab-Assignments">SYS-140 Lab Assignments</a> - Hands-on exercises and troubleshooting</li>
+<li><a href="https://claude.ai/chat/SYS-140-Chapter-Reading-Notes">SYS-140 Chapter Reading Notes</a> - Textbook summaries and analysis</li>
+<li><a href="https://claude.ai/chat/SYS-140-Command-Reference">SYS-140 Command Reference</a> - Quick command lookup</li>
+<li><a href="https://claude.ai/chat/SYS-140-Course-Projects">SYS-140 Course Projects</a> - Major assignments and assessments</li>
 </ul>
 <hr>
 <h2>🛠️ Templates &amp; Tools</h2>
 <h3>📋 Standard Templates</h3>
 <ul>
-<li><strong>Lab Report Template</strong> - Format for all lab documentation</li>
-<li><strong>Class Notes Template</strong> - Structure for lecture notes</li>
-<li><strong>Reading Notes Template</strong> - Chapter analysis format</li>
+<li><a href="https://claude.ai/chat/Lab-Report-Template">Lab Report Template</a> - Format for all lab documentation</li>
+<li><a href="https://claude.ai/chat/Class-Notes-Template">Class Notes Template</a> - Structure for lecture notes</li>
+<li><a href="https://claude.ai/chat/Reading-Notes-Template">Reading Notes Template</a> - Chapter analysis format</li>
 </ul>
 <h3>🔧 Quick Reference</h3>
 <ul>
-<li><strong>Command Library</strong> - Useful commands by topic</li>
-<li><strong>Troubleshooting Guide</strong> - Common problems and solutions</li>
-<li><strong>Study Materials</strong> - Exam prep and review notes</li>
+<li><a href="https://claude.ai/chat/Command-Library">Command Library</a> - Useful commands by topic</li>
+<li><a href="https://claude.ai/chat/Troubleshooting-Guide">Troubleshooting Guide</a> - Common problems and solutions</li>
+<li><a href="https://claude.ai/chat/Study-Materials">Study Materials</a> - Exam prep and review notes</li>
 </ul>
 <hr>
 <h2>📅 This Week</h2>
@@ -137,16 +137,171 @@ SYS-140 | [Topic] | [Assignment] | [Reading] | Planned
 <li><strong>Current Focus:</strong> Security+</li>
 <li><strong>Target Date:</strong> January 15th</li>
 <li><strong>Study Progress:</strong> 15%</li>
-<li><strong>Study Plan Details</strong> (will create separate page)</li>
+<li><a href="https://claude.ai/chat/Study-Plan-Details">Study Plan Details</a></li>
 </ul>
 <h3>💼 Career Preparation</h3>
 <ul>
-<li><strong>Skills Assessment</strong> - Current abilities and gaps</li>
-<li><strong>Industry Research</strong> - Market trends and opportunities</li>
-<li><strong>Professional Network</strong> - Contacts and connections</li>
-<li><strong>Portfolio Development</strong> - Project showcase</li>
+<li><a href="https://claude.ai/chat/Skills-Assessment">Skills Assessment</a> - Current abilities and gaps</li>
+<li><a href="https://claude.ai/chat/Industry-Research">Industry Research</a> - Market trends and opportunities</li>
+<li><a href="https://claude.ai/chat/Professional-Network">Professional Network</a> - Contacts and connections</li>
+<li><a href="https://claude.ai/chat/Portfolio-Development">Portfolio Development</a> - Project showcase</li>
 </ul>
 <hr>
 <p><em>This wiki serves as both a learning tool and professional portfolio for Colby Kenny's IT studies.</em></p></body></html><!--EndFragment-->
 </body>
-</html>
+</html># 🎓 Professional Tech Journal Wiki
+
+*Comprehensive IT Learning Documentation & Lab Notes*
+
+Welcome to my technical learning journal. This wiki documents my coursework, lab exercises, reading assignments, and professional development in Information Technology.
+
+---
+
+## 📞 Contact Information
+
+**Student:** Colby Kenny  
+**GitHub:** @Ckenny1000  
+**Email:** fresh.at.first@gmail.com  
+**Program:** Cybersecurity
+
+---
+
+## 📚 Current Courses
+
+### 🌐 NET-150 - Network Fundamentals
+- [[NET-150 Weekly Class Notes](https://claude.ai/chat/NET-150-Weekly-Class-Notes)](NET-150-Weekly-Class-Notes) - Lecture notes and key concepts
+- [[NET-150 Lab Assignments](https://claude.ai/chat/NET-150-Lab-Assignments)](NET-150-Lab-Assignments) - Hands-on exercises and troubleshooting
+- [[NET-150 Chapter Reading Notes](https://claude.ai/chat/NET-150-Chapter-Reading-Notes)](NET-150-Chapter-Reading-Notes) - Textbook summaries and analysis
+- [[NET-150 Command Reference](https://claude.ai/chat/NET-150-Command-Reference)](NET-150-Command-Reference) - Quick command lookup
+- [[NET-150 Course Projects](https://claude.ai/chat/NET-150-Course-Projects)](NET-150-Course-Projects) - Major assignments and assessments
+
+### 🔐 SEC-250-01 - Security Fundamentals
+- [[SEC-250 Weekly Class Notes](https://claude.ai/chat/SEC-250-Weekly-Class-Notes)](SEC-250-Weekly-Class-Notes) - Lecture notes and key concepts
+- [[SEC-250 Lab Assignments](https://claude.ai/chat/SEC-250-Lab-Assignments)](SEC-250-Lab-Assignments) - Hands-on exercises and troubleshooting
+- [[SEC-250 Chapter Reading Notes](https://claude.ai/chat/SEC-250-Chapter-Reading-Notes)](SEC-250-Chapter-Reading-Notes) - Textbook summaries and analysis
+- [[SEC-250 Command Reference](https://claude.ai/chat/SEC-250-Command-Reference)](SEC-250-Command-Reference) - Quick command lookup
+- [[SEC-250 Course Projects](https://claude.ai/chat/SEC-250-Course-Projects)](SEC-250-Course-Projects) - Major assignments and assessments
+
+### 💻 SYS-140-01 - System Administration
+- [[SYS-140 Weekly Class Notes](https://claude.ai/chat/SYS-140-Weekly-Class-Notes)](SYS-140-Weekly-Class-Notes) - Lecture notes and key concepts
+- [[SYS-140 Lab Assignments](https://claude.ai/chat/SYS-140-Lab-Assignments)](SYS-140-Lab-Assignments) - Hands-on exercises and troubleshooting
+- [[SYS-140 Chapter Reading Notes](https://claude.ai/chat/SYS-140-Chapter-Reading-Notes)](SYS-140-Chapter-Reading-Notes) - Textbook summaries and analysis
+- [[SYS-140 Command Reference](https://claude.ai/chat/SYS-140-Command-Reference)](SYS-140-Command-Reference) - Quick command lookup
+- [[SYS-140 Course Projects](https://claude.ai/chat/SYS-140-Course-Projects)](SYS-140-Course-Projects) - Major assignments and assessments
+
+---
+
+## 🛠️ Templates & Tools
+
+### 📋 Standard Templates
+- [[Lab Report Template](https://claude.ai/chat/Lab-Report-Template)](Lab-Report-Template) - Format for all lab documentation
+- [[Class Notes Template](https://claude.ai/chat/Class-Notes-Template)](Class-Notes-Template) - Structure for lecture notes
+- [[Reading Notes Template](https://claude.ai/chat/Reading-Notes-Template)](Reading-Notes-Template) - Chapter analysis format
+
+### 🔧 Quick Reference
+- [[Command Library](https://claude.ai/chat/Command-Library)](Command-Library) - Useful commands by topic
+- [[Troubleshooting Guide](https://claude.ai/chat/Troubleshooting-Guide)](Troubleshooting-Guide) - Common problems and solutions
+- [[Study Materials](https://claude.ai/chat/Study-Materials)](Study-Materials) - Exam prep and review notes
+
+---
+
+## 📅 This Week
+
+**Current Focus:** [What you're working on this week]
+
+| Course | Topic | Lab Due | Reading | Status |
+|--------|-------|---------|---------|--------|
+| NET-150 | [Topic] | [Lab Name] | Chapter [X] | In Progress |
+| SEC-250 | [Topic] | [Assignment] | [Reading] | Planned |
+| SYS-140 | [Topic] | [Assignment] | [Reading] | Planned |
+
+---
+
+## 📖 Standard Documentation Format
+
+Each entry in this wiki follows consistent formatting for professional reference:
+
+### 🧪 Lab Reports Include:
+- One-sentence objective summary
+- Complete procedure documentation
+- All commands used with explanations
+- Problems encountered and solutions
+- Key learning outcomes
+- Future reference materials
+
+### 📝 Class Notes Include:
+- Main topics covered
+- Key concepts and definitions
+- Practical examples and demonstrations
+- Connections to lab work
+- Questions for further study
+
+### 📚 Reading Notes Include:
+- Chapter summaries and key points
+- Important terms and definitions
+- Real-world applications
+- Review questions and answers
+- Links to course material
+
+---
+
+## 📝 Lab Documentation Standard
+
+Each lab entry includes:
+- **One sentence summary** of what the lab accomplished
+- **Key commands used** with explanations
+- **Problems encountered** and how they were solved
+- **Important takeaways** for future reference
+
+---
+
+## 📖 Study Progress
+
+### All Course Goals
+- [ ] Complete all NET-150 lab assignments with full documentation
+- [ ] Master SEC-250 security concepts and practices
+- [ ] Build strong SYS-140 system administration skills
+- [ ] Maintain weekly class notes across all courses
+- [ ] Build comprehensive command reference libraries
+
+### Skills Tracking
+- **Networking Fundamentals:** Developing
+- **Security Fundamentals:** Learning
+- **System Administration:** Starting
+- **Command Line:** Improving
+- **Troubleshooting:** Learning
+- **Documentation:** Strong
+
+---
+
+## 🔗 Quick Access
+
+**Recent Updates:**
+- Latest lab: [Lab name and date]
+- Current chapter: [Chapter number]
+- This week's focus: [Main topic]
+
+**For Instructors:**
+- Shared with: @gmcyber (NET-150)
+- Updated: [Date]
+- Contact: fresh.at.first@gmail.com
+
+---
+
+## 🎓 Professional Development
+
+### 📜 Certification Goals
+- **Current Focus:** Security+
+- **Target Date:** January 15th
+- **Study Progress:** 15%
+- [[Study Plan Details](https://claude.ai/chat/Study-Plan-Details)](Study-Plan-Details)
+
+### 💼 Career Preparation
+- [[Skills Assessment](https://claude.ai/chat/Skills-Assessment)](Skills-Assessment) - Current abilities and gaps
+- [[Industry Research](https://claude.ai/chat/Industry-Research)](Industry-Research) - Market trends and opportunities
+- [[Professional Network](https://claude.ai/chat/Professional-Network)](Professional-Network) - Contacts and connections
+- [[Portfolio Development](https://claude.ai/chat/Portfolio-Development)](Portfolio-Development) - Project showcase
+
+---
+
+*This wiki serves as both a learning tool and professional portfolio for Colby Kenny's IT studies.*
