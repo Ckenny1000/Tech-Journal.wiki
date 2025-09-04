@@ -1,1 +1,1 @@
-- [NET-150 Lab Assignments](NET-150-Lab-Assignments)
+- [Lab #1: Data Types & Conversions](Lab #1: Data Types & Conversions)
