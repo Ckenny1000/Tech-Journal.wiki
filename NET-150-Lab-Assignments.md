@@ -1,2 +1,2 @@
-- [SYS-140 Lab Assignments](SYS-140-Lab-Assignments) 
-- (Lab #1: Data Types & Conversions)
+- (SYS-140 Lab Assignments)
+- [Lab #1: Data Types & Conversions]
